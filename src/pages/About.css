@@ -1,0 +1,593 @@
+/* ======================================================
+   ABOUT PAGE - Polished & Consolidated
+   Clean, maintainable, and fully responsive
+====================================================== */
+
+.about-page {
+  position: relative;
+  overflow: hidden;
+  background: #E4FDFB;
+  min-height: 100vh;
+}
+
+/* ======================================================
+   BACKGROUND GLOW
+====================================================== */
+
+.about-glow {
+  position: absolute;
+  top: -200px;
+  right: -150px;
+  width: 650px;
+  height: 650px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(139, 92, 246, 0.18),
+    transparent 70%
+  );
+  filter: blur(80px);
+  pointer-events: none;
+  animation: floatGlow 12s ease-in-out infinite;
+}
+
+@keyframes floatGlow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(40px); }
+}
+
+/* ======================================================
+   HERO SECTION
+====================================================== */
+
+.about-hero {
+  max-width: 1500px;
+  margin: 0 auto;
+  min-height: 100vh;
+  padding: 100px 50px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-label {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 0.82rem;
+  color: #6BD9D3;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.hero-title2 {
+  font-size: clamp(4rem, 8vw, 7rem);
+  line-height: 0.95;
+  font-weight: 700;
+  color: #111;
+  max-width: 900px;
+  letter-spacing: -4px;
+  text-align: center;
+}
+
+.hero-description {
+  margin-top: 60px;
+  max-width: 800px;
+  font-size: 1.4rem;
+  line-height: 1.9;
+  color: #5d5d5d;
+  text-align: center;
+}
+
+.hero-bottom {
+  padding-top: 90px;
+  width: 100%;
+}
+
+.hero-line {
+  width: 100%;
+  height: 6px;
+  background: rgba(0, 0, 0, 0.08);
+  margin-bottom: 28px;
+}
+
+.scroll-indicator {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #666;
+  font-size: 0.95rem;
+  transition: 0.35s ease;
+}
+
+.scroll-indicator svg {
+  transition: 0.35s ease;
+}
+
+.scroll-indicator:hover svg {
+  transform: translate(4px, 4px);
+  color: #6BD9D3;
+}
+
+/* ======================================================
+   PHILOSOPHY SECTION
+====================================================== */
+
+.philosophy {
+  max-width: 1400px;
+  margin: -40vh auto 0;
+  padding: 140px 70px;
+}
+
+.philosophy-editorial {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 80px;
+  align-items: end;
+  margin-bottom: 90px;
+}
+
+.philosophy-editorial h2 {
+  font-size: clamp(3rem, 5vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -3px;
+  color: #111;
+}
+
+.philosophy-editorial p {
+  font-size: 1.15rem;
+  line-height: 2;
+  color: #666;
+}
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.philosophy-card {
+  background: #fff;
+  padding: 45px;
+  border-radius: 28px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+}
+
+.philosophy-card:hover {
+  transform: translateY(-8px);
+  border-color: #6BD9D3;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.08);
+}
+
+.philosophy-card span {
+  font-size: 1.6rem;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 24px;
+  color: #111;
+}
+
+.philosophy-card p {
+  line-height: 1.9;
+  color: #666;
+}
+
+/* ======================================================
+   JOURNEY SECTION
+====================================================== */
+
+.journey {
+  max-width: 1400px;
+  margin: -40vh auto 0;
+  padding: 140px 70px;
+}
+
+.journey-heading {
+  margin-bottom: 90px;
+  text-align: center;
+}
+
+.journey-heading span {
+  display: block;
+  margin-bottom: 18px;
+  color: #6BD9D3;
+  letter-spacing: 3px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.journey-heading h2 {
+  font-size: clamp(3rem, 5vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -3px;
+  color: #111;
+}
+
+.journey-item {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 60px;
+  padding: 70px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+}
+
+.journey-item:last-child {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.journey-item:hover {
+  transform: translateX(12px);
+}
+
+.journey-item:hover .journey-year,
+.journey-item:hover h3 {
+  color: #6BD9D3;
+}
+
+.journey-year {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #b8b8b8;
+  transition: 0.35s ease;
+  letter-spacing: -1px;
+}
+
+.journey-content h3 {
+  font-size: 2rem;
+  color: #111;
+  margin-bottom: 20px;
+  transition: 0.35s ease;
+}
+
+.journey-content p {
+  max-width: 650px;
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: #666;
+}
+
+/* ======================================================
+   SKILLS SECTION
+====================================================== */
+
+.skills-section {
+  padding: 150px 0;
+  overflow: hidden;
+  margin-top: -40vh;
+}
+
+.skills-header {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 50px 60px;
+}
+
+.skills-header h2 {
+  font-size: clamp(3rem, 5vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -3px;
+  color: #111;
+}
+
+.marquee {
+  overflow: hidden;
+  width: 100%;
+  margin: 18px 0;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 22px;
+  animation: marqueeLeft 30s linear infinite;
+}
+
+.marquee-track.right {
+  animation: marqueeRight 28s linear infinite;
+}
+
+.marquee-track.slow {
+  animation-duration: 38s;
+}
+
+.skill-pill {
+  flex-shrink: 0;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 9999px;
+  padding: 18px 34px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #111;
+  transition: all 0.35s ease;
+  cursor: default;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.skill-pill:hover {
+  transform: translateY(-6px) scale(1.04);
+  border-color: #6BD9D3;
+  box-shadow: 0 20px 40px rgba(139, 92, 246, 0.15);
+  color: #6BD9D3;
+}
+
+.skills-quote {
+  max-width: 760px;
+  margin: 120px auto 0;
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+  line-height: 1.35;
+  letter-spacing: -1px;
+  color: #222;
+  padding: 0 24px;
+}
+
+/* Marquee Animations */
+@keyframes marqueeLeft {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes marqueeRight {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+
+/* ======================================================
+   ABOUT CTA SECTION
+====================================================== */
+
+.about-cta {
+  position: relative;
+  max-width: 1200px;
+  margin: 90px auto;
+  padding: 70px;
+  border-radius: 40px;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.92),
+    rgba(139, 92, 246, 0.08)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.06);
+  transition: all 0.4s ease;
+}
+
+.about-cta:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 40px 90px rgba(0, 0, 0, 0.08);
+  border-color: rgba(139, 92, 246, 0.25);
+}
+
+.cta-glow {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  right: -100px;
+  top: -100px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(139, 92, 246, 0.18),
+    transparent 70%
+  );
+  filter: blur(50px);
+  transition: 0.5s ease;
+}
+
+.about-cta:hover .cta-glow {
+  transform: scale(1.2);
+}
+
+.cta-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+.cta-left {
+  max-width: 620px;
+}
+
+.cta-label {
+  display: inline-block;
+  margin-bottom: 22px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #6BD9D3;
+}
+
+.cta-left h2 {
+  font-size: clamp(2.3rem, 4vw, 3.6rem);
+  line-height: 1;
+  letter-spacing: -2px;
+  color: #111;
+  margin-bottom: 24px;
+}
+
+.cta-left p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #666;
+}
+
+.cta-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.cta-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 32px;
+  border-radius: 9999px;
+  background: #111;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.35s ease;
+}
+
+.cta-button svg {
+  transition: 0.35s ease;
+}
+
+.cta-button:hover {
+  background: #6BD9D3;
+  transform: translateY(-3px);
+}
+
+.cta-button:hover svg {
+  transform: translate(5px, -5px);
+}
+
+.cta-right small {
+  color: #777;
+  font-size: 0.85rem;
+  text-align: right;
+  line-height: 1.6;
+}
+
+/* ======================================================
+   RESPONSIVE DESIGN
+====================================================== */
+
+@media (max-width: 992px) {
+  .about-hero { padding: 140px 40px 80px; }
+  .hero-description { max-width: 100%; font-size: 1.1rem; }
+
+  .philosophy,
+  .journey { padding: 120px 40px; }
+  .philosophy-editorial { grid-template-columns: 1fr; gap: 30px; }
+  .philosophy-grid { grid-template-columns: 1fr; }
+
+  .journey-item { grid-template-columns: 1fr; gap: 25px; }
+
+  .skills-header { padding: 0 40px 70px; }
+  .skill-pill { padding: 16px 28px; font-size: 0.95rem; }
+
+  .about-cta {
+    padding: 55px 40px;
+    margin: 100px 40px;
+  }
+  .cta-content { flex-direction: column; align-items: flex-start; }
+  .cta-right { align-items: flex-start; }
+  .cta-right small { text-align: left; }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    min-height: auto;
+    padding: 120px 24px 60px;
+  }
+  .hero-title2 {
+    font-size: 3.4rem;
+    letter-spacing: -2px;
+  }
+  .hero-bottom { padding-top: 70px; }
+
+  .philosophy,
+  .journey,
+  .skills-section { margin-top: 0; }
+
+  .skills-section { padding: 100px 0; }
+  .skills-header { padding: 0 24px 50px; }
+  .skills-header h2 { font-size: 2.8rem; }
+
+  .journey-heading h2,
+  .philosophy-editorial h2 { font-size: 2.8rem; }
+
+  .journey-year { font-size: 1.8rem; }
+  .journey-content h3 { font-size: 1.6rem; }
+  .journey-content p { font-size: 1rem; }
+
+  .skill-pill { padding: 14px 24px; font-size: 0.9rem; }
+  .skills-quote { margin-top: 80px; font-size: 1.5rem; }
+}
+
+@media (max-width: 480px) {
+  .about-hero {
+    padding: 100px 18px 40px;
+  }
+  .hero-label {
+    font-size: 0.72rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+  }
+  .hero-title2 {
+    font-size: 2.3rem;
+    letter-spacing: -1px;
+  }
+  .hero-description {
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+  .hero-bottom { padding-top: 30px; }
+  .scroll-indicator { font-size: 0.8rem; }
+
+  .philosophy,
+  .journey {
+    padding: 70px 16px;
+  }
+  .philosophy-editorial {
+    margin-bottom: 50px;
+    gap: 20px;
+  }
+  .philosophy-editorial h2,
+  .journey-heading h2,
+  .skills-header h2 {
+    font-size: 2.2rem;
+    letter-spacing: -1px;
+  }
+  .philosophy-editorial p { font-size: 1rem; line-height: 1.8; }
+  .philosophy-card { padding: 28px; border-radius: 20px; }
+
+  .journey-item {
+    padding: 40px 0;
+    gap: 14px;
+  }
+  .journey-year { font-size: 1.5rem; }
+  .journey-content h3 { font-size: 1.3rem; margin-bottom: 12px; }
+  .journey-content p { font-size: 0.92rem; line-height: 1.75; }
+
+  .skills-section {
+    padding-top: 35px;
+    padding-bottom: 70px;
+    margin-top: -10vh;
+  }
+  .skills-header { padding: 0 16px 32px; }
+  .skill-pill { padding: 10px 18px; font-size: 0.82rem; }
+  .skills-quote {
+    margin-top: 50px;
+    font-size: 1.25rem;
+    padding: 0 16px;
+  }
+
+  .about-cta {
+    margin: 50px 14px;
+    padding: 30px 20px;
+    border-radius: 20px;
+  }
+  .cta-label {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+  }
+  .cta-left h2 { font-size: 1.7rem; letter-spacing: -1px; }
+  .cta-left p { font-size: 0.92rem; line-height: 1.7; }
+  .cta-button { padding: 15px 22px; font-size: 0.92rem; }
+  .cta-right small { font-size: 0.78rem; }
+}

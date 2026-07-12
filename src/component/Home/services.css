@@ -1,0 +1,215 @@
+.services{
+    padding:60px 0;
+    background:#ECFAF9;
+}
+
+.services-container{
+    width:min(92%,1400px);
+    margin:auto;
+}
+
+.services-tag{
+    display:block;
+    margin-bottom:18px;
+text-align: center;
+    font-size:12px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+
+    color:#777;
+}
+
+.services-heading{
+
+    max-width:900px;
+
+    font-size:clamp(2.8rem,5vw,4.8rem);
+
+    line-height:1;
+
+    font-weight:400;
+
+    margin-bottom:90px;
+}
+
+.services-grid{
+
+    display:grid;
+
+    grid-template-columns:45% 50%;
+
+    gap:70px;
+
+    align-items:start;
+}
+
+/* LEFT */
+
+.services-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    border-top:1px solid #d8d8d8;
+}
+
+.service-item{
+
+    display:flex;
+
+    gap:30px;
+
+    padding:34px 0;
+
+    border-bottom:1px solid #d8d8d8;
+
+    cursor:pointer;
+
+    transition:.35s;
+}
+
+.service-number{
+
+    min-width:45px;
+
+    color:#999;
+
+    transition:.35s;
+}
+
+.service-item h3{
+
+    font-size:1.4rem;
+
+    margin-bottom:8px;
+
+    font-weight:500;
+}
+
+.service-item p{
+
+    color:#666;
+
+    line-height:1.7;
+}
+
+.service-item.active{
+
+    padding-left:20px;
+}
+
+.service-item.active .service-number{
+
+    color:#0EA89F;
+}
+
+.service-item.active h3{
+
+    color:#0EA89F;
+}
+
+/* RIGHT */
+
+.service-preview{
+
+    background:white;
+
+    padding:55px;
+
+    border-radius:24px;
+
+    min-height:520px;
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+.preview-label{
+
+    font-size:14px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    color:#0EA89F;
+
+    margin-bottom:25px;
+}
+
+.preview-description{
+
+    font-size:1.25rem;
+
+    line-height:1.9;
+
+    color:#444;
+
+    margin-bottom:40px;
+}
+
+.preview-divider{
+
+    width:100%;
+
+    height:1px;
+
+    background:#e5e5e5;
+
+    margin-bottom:35px;
+}
+
+.preview-features{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin-bottom:50px;
+}
+
+.preview-features span{
+
+    font-size:15px;
+
+    color:#555;
+}
+
+blockquote{
+
+    margin-top:auto;
+
+    font-size:1.4rem;
+
+    font-style:italic;
+
+    color:#1f1f1f;
+
+    line-height:1.7;
+}
+
+@media(max-width:992px){
+
+.services-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.service-preview{
+
+min-height:auto;
+
+}
+
+.preview-features{
+
+grid-template-columns:1fr;
+
+}
+
+}

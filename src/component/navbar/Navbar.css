@@ -1,0 +1,767 @@
+/* =======================
+   TOP NAVBAR
+======================= */
+
+.top-navbar{
+    position:fixed;
+    top:28px;
+    left:50%;
+    transform:translateX(-50%);
+    width:min(94%,1450px);
+    max-width: 1450px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:999;
+    background:rgba(45, 45, 45, 0.75);
+    border-radius: 24px;
+    padding: 5px 30px;
+    box-sizing: border-box; /* Important! */
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:700;
+    color:#e4fdfb;
+    text-decoration:none;
+    letter-spacing:-1px;
+    white-space: nowrap; /* Prevent logo from wrapping */
+}
+
+.github-btn{
+    width:56px;
+    height:56px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    text-decoration:none;
+    color:#111;
+    background:#e4fdfb;
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(0,0,0,.08);
+    transition:.35s;
+    flex-shrink: 0; /* Prevent button from shrinking */
+}
+
+.github-btn:hover{
+    transform:translateY(-4px);
+    background:white;
+}
+
+
+/* =======================
+   FLOATING DOCK
+======================= */
+.floating-dock{
+    position:fixed;
+    left:50%;
+    bottom:28px;
+    transform:translateX(-50%);
+    display:flex;
+    gap:8px;
+    padding:5px;
+    background:
+    linear-gradient(
+    180deg,
+    rgba(22,22,22,.82),
+    rgba(10,10,10,.72)
+    );
+    backdrop-filter:
+    blur(22px)
+    saturate(180%);
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,.08);
+    z-index:1000;
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.25);
+    max-width: 94vw; /* Prevent dock from overflowing */
+    box-sizing: border-box;
+}
+
+.dock-link{
+    position:relative;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:5px 10px;
+    border-radius:999px;
+    color:#d0d0d0;
+    text-decoration:none;
+    overflow:hidden;
+    transition:.3s;
+    flex-shrink: 0; /* Prevent links from shrinking */
+}
+
+.dock-link svg{
+    z-index:2;
+}
+
+.dock-link span{
+    z-index:2;
+    font-size:.92rem;
+}
+
+.active-pill{
+    position:absolute;
+    inset:0;
+    background:#c3eeea;
+    border-radius:999px;
+    z-index:1;
+}
+
+.dock-link:hover{
+    color:white;
+    transform:translateY(-1px);
+}
+
+/* =======================
+   ITEMS
+======================= */
+
+.dock-link{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    width:52px;
+    height:52px;
+    border-radius:999px;
+    color:#d2d2d2;
+    text-decoration:none;
+    transition:.35s;
+}
+
+.dock-icon{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+}
+
+.dock-text{
+    width:0;
+    overflow:hidden;
+    white-space:nowrap;
+    opacity:0;
+    transition:.35s;
+}
+
+.dock-link:hover{
+    color:white;
+    transform:translateY(-2px);
+}
+
+/* ACTIVE */
+.dock-link.active{
+    width:auto;
+    padding:0 20px;
+    background:#c3eeea;
+    color:white;
+}
+
+.dock-link.active .dock-text{
+    width:auto;
+    opacity:1;
+}
+
+
+/* =======================
+   HERO SECTION
+======================= */
+
+.hero {
+    background:#e4fdfb;
+    min-height: 100vh;
+    padding: 40px 0 80px;
+}
+
+.hero-container {
+    width: min(92%, 1400px);
+    margin: auto;
+    box-sizing: border-box;
+    padding: 0 10px; /* Add some breathing room */
+}
+
+/* ---------------- HERO INTRO ---------------- */
+
+.hero-tag {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    max-width: 800px;
+    font-size: clamp(2rem, 5vw, 4.8rem);
+    line-height: .92;
+    font-weight: 500;
+    color: #1d1d1d;
+    margin-bottom: 20px;
+    margin-top: 70px;
+    word-wrap: break-word; /* Prevent long words from breaking layout */
+}
+
+.hero-description {
+    max-width: 700px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #666;
+    margin-bottom: 55px;
+}
+
+/* ---------------- HERO CARD ---------------- */
+
+.hero-slider {
+    display: grid;
+    grid-template-columns: 34% 66%;
+    background: #fff;
+    overflow: hidden;
+    border-radius: 20px; /* Add subtle rounding */
+}
+
+/* ---------------- LEFT PANEL ---------------- */
+
+.slider-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #202020;
+    color: #fff;
+    padding: 45px;
+    overflow: hidden; /* Prevent content overflow */
+}
+
+.slider-content-inner {
+    opacity: 1;
+    transition: opacity .35s ease;
+}
+
+.slider-content-inner.fade {
+    opacity: 0;
+}
+
+.slider-label {
+    display: block;
+    margin-bottom: 18px;
+    color: #8d8d8d;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.slider-content h2 {
+    margin-bottom: 20px;
+    font-size: 2.2rem;
+    line-height: 1;
+    font-weight: 500;
+    word-wrap: break-word;
+}
+
+.slider-content p {
+    margin-bottom: 40px;
+    color: #bcbcbc;
+    line-height: 1.8;
+    word-wrap: break-word;
+}
+
+/* ---------------- BUTTONS ---------------- */
+
+.slider-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap; /* Allow buttons to wrap if needed */
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .25s ease;
+    white-space: nowrap; /* Keep button text on one line */
+}
+
+.primary-btn {
+    background: white;
+    color: black;
+    text-decoration: none;
+}
+
+.secondary-btn {
+    background: #31C6BF;
+    color: white;
+    text-decoration: none;
+}
+
+.primary-btn:hover {
+    background: #ececec;
+}
+
+.secondary-btn:hover {
+    background: #31C6BF;
+}
+
+/* ---------------- PROGRESS ---------------- */
+
+.slider-footer {
+    margin-top: auto;
+}
+
+.progress-track {
+    width: 100%;
+    height: 3px;
+    background: rgba(255,255,255,.15);
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 100%;
+    height: 100%;
+    background: white;
+    transform-origin: left;
+    animation: progress 5s linear forwards;
+}
+
+.progress-fill.paused {
+    animation-play-state: paused;
+}
+
+@keyframes progress {
+    from {
+        transform: scaleX(0);
+    }
+    to {
+        transform: scaleX(1);
+    }
+}
+
+/* ---------------- IMAGE ---------------- */
+.slider-image{
+    position:relative;
+    min-height:620px;
+    overflow:hidden;
+}
+
+.hero-image{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.current{
+    opacity:1;
+    z-index:2;
+}
+.previous{
+    opacity:0;
+    transition:opacity .45s ease;
+    z-index:1;
+}
+.current-image{
+    z-index:2;
+    animation:fadeIn .5s ease;
+}
+
+.previous-image{
+    z-index:1;
+    animation:fadeOut .5s ease forwards;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+@keyframes fadeOut{
+    from{
+        opacity:1;
+    }
+    to{
+        opacity:0;
+    }
+}
+
+/* ---------------- NAVIGATION ---------------- */
+
+.slider-navigation {
+    position: absolute;
+    right: 25px;
+    bottom: 25px;
+    display: flex;
+    gap: 12px;
+}
+
+.slider-navigation button {
+    width: 52px;
+    height: 52px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255,255,255,.92);
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+    transition: .25s ease;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.slider-navigation button:hover {
+    background: white;
+}
+
+
+/* =============================================
+   ✅ MOBILE RESPONSIVE - FIXED OVERFLOW
+   ============================================= */
+
+/* --- TABLETS & SMALL LAPTOPS --- */
+@media (max-width: 1024px) {
+    .top-navbar {
+        top: 20px;
+        padding: 5px 20px;
+        width: min(96%, 1400px);
+    }
+
+    .logo {
+        font-size: 1.8rem;
+    }
+
+    .github-btn {
+        width: 50px;
+        height: 50px;
+    }
+
+    .hero-slider {
+        grid-template-columns: 1fr;
+    }
+
+    .slider-image {
+        height: 450px;
+    }
+
+    .slider-content {
+        padding: 35px 30px;
+    }
+
+    .slider-content h2 {
+        font-size: 1.9rem;
+    }
+
+    .hero-title {
+        margin-top: 50px;
+        font-size: clamp(2rem, 4.5vw, 3.8rem);
+    }
+}
+
+/* --- PHONES (PORTRAIT & LANDSCAPE) --- */
+@media (max-width: 768px) {
+    /* NAVBAR - FIXED OVERFLOW */
+    .top-navbar {
+        top: 16px;
+        padding: 4px 10px;
+        border-radius: 20px;
+        width: min(91%, 550px);
+        max-width: 92vw;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+        letter-spacing: -0.5px;
+    }
+
+    .github-btn {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+    }
+
+    .github-btn svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    /* FLOATING DOCK - FIXED OVERFLOW */
+    .floating-dock {
+        bottom: 18px;
+        padding: 5px 6px;
+        gap: 4px;
+        border-radius: 999px;
+        max-width: 92vw;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        box-sizing: border-box;
+    }
+
+    .floating-dock::-webkit-scrollbar {
+        display: none;
+    }
+
+    .dock-link {
+        width: 40px;
+        height: 40px;
+        gap: 4px;
+        padding: 4px 6px;
+        flex-shrink: 0;
+    }
+
+    .dock-link svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .dock-link span {
+        font-size: 0.7rem;
+    }
+
+    .dock-link.active {
+        padding: 0 12px;
+        width: auto;
+        flex-shrink: 0;
+    }
+
+    .dock-link.active .dock-text {
+        font-size: 0.7rem;
+    }
+
+    /* HERO - FIXED OVERFLOW */
+    .hero {
+        padding: 0 0 50px;
+        min-height: auto;
+    }
+
+    .hero-container {
+        width: min(94%, 600px);
+        padding: 0 5px;
+    }
+
+    .hero-title {
+        margin-top: 76px;
+        font-size: clamp(1.6rem, 5vw, 2.4rem);
+        line-height: 1.05;
+        max-width: 100%;
+    }
+
+    .hero-description {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 30px;
+        max-width: 100%;
+    }
+
+    .hero-tag {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero-slider {
+        border-radius: 16px;
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+
+    .slider-content {
+        padding: 24px 18px 28px;
+        order: 2;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .slider-content-inner {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .slider-label {
+        font-size: 10px;
+        margin-bottom: 12px;
+    }
+
+    .slider-content h2 {
+        font-size: 1.4rem;
+        line-height: 1.1;
+        margin-bottom: 12px;
+    }
+
+    .slider-content p {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 24px;
+    }
+
+    .slider-buttons {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        padding: 12px 20px;
+        font-size: 14px;
+        text-align: center;
+        width: 100%;
+        display: block;
+        box-sizing: border-box;
+        white-space: nowrap;
+    }
+
+    .slider-image {
+        height: 260px;
+        min-height: 260px;
+        order: 1;
+        width: 100%;
+    }
+
+    .slider-navigation {
+        right: 14px;
+        bottom: 14px;
+        gap: 8px;
+    }
+
+    .slider-navigation button {
+        width: 40px;
+        height: 40px;
+        font-size: 14px;
+        background: rgba(255,255,255,.95);
+    }
+
+    .slider-footer {
+        margin-top: 20px;
+    }
+
+    .progress-track {
+        height: 2px;
+    }
+}
+
+/* --- SMALL PHONES (under 480px) --- */
+@media (max-width: 480px) {
+    /* NAVBAR */
+    .top-navbar {
+        top: 10px;
+        padding: 3px 10px;
+        border-radius: 14px;
+        width: min(90%, 400px);
+        max-width: 94vw;
+    }
+
+    .logo {
+        font-size: 0.95rem;
+        letter-spacing: -0.3px;
+    }
+
+    .github-btn {
+        width: 32px;
+        height: 32px;
+    }
+
+    .github-btn svg {
+        width: 15px;
+        height: 15px;
+    }
+
+    /* FLOATING DOCK */
+    .floating-dock {
+        bottom: 12px;
+        padding: 4px 5px;
+        gap: 3px;
+        max-width: 94vw;
+    }
+
+    .dock-link {
+        width: 34px;
+        height: 34px;
+        padding: 3px 4px;
+        gap: 3px;
+    }
+
+    .dock-link svg {
+        width: 15px;
+        height: 15px;
+    }
+
+    .dock-link span {
+        font-size: 0.6rem;
+    }
+
+    .dock-link.active {
+        padding: 0 8px;
+    }
+
+    .dock-link.active .dock-text {
+        font-size: 0.6rem;
+    }
+
+    /* HERO */
+    .hero {
+        padding: 0 0 30px;
+    }
+
+    .hero-container {
+        width: 96%;
+        padding: 0 4px;
+    }
+
+    .hero-title {
+        margin-top: 64px;
+        font-size: clamp(1.3rem, 6vw, 1.8rem);
+    }
+
+    .hero-description {
+        font-size: 13px;
+        line-height: 1.5;
+        margin-bottom: 20px;
+    }
+
+    .hero-slider {
+        border-radius: 12px;
+    }
+
+    .slider-content {
+        padding: 16px 14px 20px;
+    }
+
+    .slider-content h2 {
+        font-size: 1.1rem;
+    }
+
+    .slider-content p {
+        font-size: 13px;
+        margin-bottom: 18px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    .slider-image {
+        height: 180px;
+        min-height: 180px;
+    }
+
+    .slider-navigation {
+        right: 10px;
+        bottom: 10px;
+        gap: 6px;
+    }
+
+    .slider-navigation button {
+        width: 34px;
+        height: 34px;
+        font-size: 12px;
+    }
+}
