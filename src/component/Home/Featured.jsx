@@ -276,7 +276,7 @@ const Featured = () => {
           }
 
           .project-card {
-            aspect-ratio: 4 / 3;
+            aspect-ratio: 14 / 19;
             border-radius: 20px;
             width: 100%;
             max-width: 100%;
@@ -289,8 +289,8 @@ const Featured = () => {
 
           .overlay {
             padding: 24px 20px;
-            opacity: 1; /* Always visible on mobile for better UX */
-            background: linear-gradient(
+            opacity: 0;
+             background: linear-gradient(
               to top,
               rgba(0,0,0,.8),
               rgba(0,0,0,.2),
@@ -314,18 +314,19 @@ const Featured = () => {
             opacity: 0.9;
           }
 
-          /* Keep hover effect but make it subtle on mobile */
           .project-card:hover {
             transform: translateY(-4px);
           }
+            
+        .project-card:hover .overlay {
+          opacity: 1;
+        }
 
           .project-card:hover img {
             transform: scale(1.04);
           }
 
-          .project-card:hover .overlay {
-            opacity: 1;
-          }
+         
 
           .featured-footer {
             margin-top: 50px;
@@ -370,10 +371,19 @@ const Featured = () => {
             aspect-ratio: 16 / 10;
             border-radius: 16px;
           }
+            .project-card:hover{
+            transform:translateY(-2)
+            }
+             .project-card:hover .overlay {
+          opacity: 1;
+        }
 
           .overlay {
             padding: 18px 16px;
+            opacity:0;
           }
+      
+       
 
           .overlay span {
             font-size: 0.5rem;
