@@ -1,5 +1,5 @@
 import React from "react";
-import Pharmacy from "../../assets/Pharmacy.jpg"
+import Pharmacy from "../../assets/pharmacy.jpg"
 import ecommerce from "../../assets/ecommerce.jpg"
 import saat from "../../assets/saat2.png"
 
